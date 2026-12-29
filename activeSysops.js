@@ -1,5 +1,5 @@
 /*
-* [[m:user:Hoo man]]; Version 5.5.0; 2023-05-18;
+* [[m:user:Hoo man]]; Version 5.5.1; 2026-12-29;
 *
 * Shows the number of active (one log entry in the last 7 days or as configured) administrators.
 * Uses data from tool labs.
@@ -255,6 +255,16 @@ mw.loader.using( [ 'mediawiki.util', 'mediawiki.jqueryMsg', 'mediawiki.api' ], f
 			mw.messages.set( {
 				'hoo-activeSysops-toolbarText': '$1 명의 활동하는 관리자',
 				'hoo-activeSysops-GSWiki': '전역 관리자 위키'
+			} );
+		} else if ( lang === 'zh-hans' ) {
+			mw.messages.set( {
+				'hoo-activeSysops-toolbarText': '$1名活跃管理员',
+				'hoo-activeSysops-GSWiki': '此维基允许全域管理员执行管理操作'
+			} );
+		} else if ( lang === 'zh-hant' ) {
+			mw.messages.set( {
+				'hoo-activeSysops-toolbarText': '$1名活躍管理員',
+				'hoo-activeSysops-GSWiki': '此維基允許全域管理員執行管理操作'
 			} );
 		} else {
 			mw.messages.set( {
